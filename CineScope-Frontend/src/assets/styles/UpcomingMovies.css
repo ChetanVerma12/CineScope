@@ -1,0 +1,35 @@
+.upcoming-section {
+    padding-top: 20px;
+}
+
+.upcoming-section .section-title {
+    border-left: 4px solid var(--primary-color);
+    padding-left: 12px;
+}
+
+.upcoming-section .movie-loading,
+.upcoming-section .movie-empty {
+    text-align: center;
+    padding: 35px 10px;
+    color: var(--text-secondary);
+}
+
+.upcoming-section .movie-error {
+    text-align: center;
+    padding: 25px;
+    color: #ff5555;
+}
+
+.upcoming-section .movie-error button {
+    margin-top: 12px;
+    padding: 10px 22px;
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.upcoming-section .movie-error button:hover {
+    background: #c90812;
+}

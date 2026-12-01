@@ -1,0 +1,85 @@
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Root Variables */
+:root {
+    --primary-color: #e50914;
+    --secondary-color: #f5c518;
+
+    --bg-primary: #0b0b0f;
+    --bg-secondary: #15151c;
+    --bg-card: #1c1c25;
+
+    --text-primary: #ffffff;
+    --text-secondary: #a1a1aa;
+
+    --border-color: #30303a;
+}
+
+/* Body */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    min-height: 100vh;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Buttons */
+button {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/* Images */
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Common Section */
+.section {
+    padding: 40px 0;
+}
+
+/* Section Heading */
+.section-title {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        width: 94%;
+    }
+
+    .section {
+        padding: 25px 0;
+    }
+
+    .section-title {
+        font-size: 21px;
+    }
+}

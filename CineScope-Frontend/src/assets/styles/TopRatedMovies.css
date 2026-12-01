@@ -1,0 +1,27 @@
+
+.top-rated-section .movie-loading,
+.top-rated-section .movie-empty {
+    text-align: center;
+    padding: 35px 10px;
+    color: var(--text-secondary);
+}
+
+.top-rated-section .movie-error {
+    text-align: center;
+    padding: 25px;
+    color: #ff5555;
+}
+
+.top-rated-section .movie-error button {
+    margin-top: 12px;
+    padding: 10px 22px;
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.top-rated-section .movie-error button:hover {
+    background: #c90812;
+}

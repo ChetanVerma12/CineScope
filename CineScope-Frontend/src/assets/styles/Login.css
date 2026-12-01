@@ -1,0 +1,378 @@
+
+/* ================================
+   LOGIN PAGE
+================================ */
+
+.auth-page {
+    box-sizing: border-box;
+    min-height: 100vh;
+    min-height: 100dvh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 65px 20px 20px;
+    position: relative;
+    background: var(--bg-primary, #0b0b0f);
+    overflow-x: hidden;
+}
+
+.auth-page *,
+.auth-page *::before,
+.auth-page *::after {
+    box-sizing: border-box;
+}
+
+/* ================================
+   HOME BUTTON
+================================ */
+
+.login-home-btn {
+    position: absolute;
+    top: 20px;
+    left: 25px;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #1c1c24;
+    color: #ffffff;
+    border: 1px solid #34343f;
+    border-radius: 9px;
+    font-size: 16px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.login-home-btn:hover {
+    background: #e50914;
+    color: #ffffff;
+    border-color: #e50914;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(229, 9, 20, 0.25);
+}
+
+/* ================================
+   LOGIN CARD
+================================ */
+
+.auth-card {
+    width: 100%;
+    max-width: 450px;
+    background: var(--bg-secondary, #15151c);
+    border: 1px solid var(--border-color, #30303a);
+    border-radius: 14px;
+    padding: 27px 32px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.35);
+    transition: border-color 0.3s ease;
+}
+
+.auth-card:hover {
+    border-color: #44444f;
+}
+
+/* ================================
+   LOGIN HEADING
+================================ */
+
+.auth-heading {
+    text-align: center;
+    margin-bottom: 23px;
+}
+
+.auth-heading h1 {
+    font-size: 27px;
+    font-weight: 800;
+    margin-bottom: 7px;
+    color: #ffffff;
+    letter-spacing: -0.5px;
+}
+
+.auth-heading p {
+    color: var(--text-secondary, #a1a1aa);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* ================================
+   INPUT GROUP
+================================ */
+
+.auth-input-group {
+    margin-bottom: 16px;
+}
+
+.auth-input-group > label {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #f4f4f5;
+}
+
+/* Input Wrapper */
+
+.auth-input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-height: 47px;
+    background: var(--bg-card, #1c1c24);
+    border: 1px solid var(--border-color, #30303a);
+    border-radius: 8px;
+    padding: 0 13px;
+    transition: all 0.3s ease;
+}
+
+.auth-input-wrapper:hover {
+    border-color: #555560;
+}
+
+.auth-input-wrapper:focus-within {
+    border-color: #e50914;
+    box-shadow: 0 0 0 3px rgba(229, 9, 20, 0.12);
+}
+
+.auth-input-wrapper svg {
+    color: #a1a1aa;
+    flex-shrink: 0;
+    font-size: 14px;
+}
+
+/* Input Fields */
+
+.auth-input-wrapper input {
+    width: 100%;
+    height: 45px;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #ffffff;
+    font-size: 13px;
+    font-family: inherit;
+}
+
+.auth-input-wrapper input::placeholder {
+    color: #777782;
+}
+
+/* Role Dropdown */
+
+.auth-input-wrapper select {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    height: 45px;
+    padding: 0 10px;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    color: #ffffff;
+    font-size: 13px;
+    font-family: inherit;
+    cursor: pointer;
+    appearance: auto;
+}
+
+.auth-input-wrapper select option {
+    background-color: #1c1c24;
+    color: #ffffff;
+    padding: 10px;
+}
+
+.auth-input-wrapper select:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* Password Toggle */
+
+.password-toggle {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    color: #a1a1aa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7px;
+    transition: color 0.3s ease;
+}
+
+.password-toggle:hover {
+    color: #e50914;
+}
+
+/* ================================
+   LOGIN OPTIONS
+================================ */
+
+.auth-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    margin: 3px 0 20px;
+}
+
+/* Remember Me */
+
+.auth-options .remember-me-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #b5b5bf;
+    cursor: pointer;
+    user-select: none;
+    transition: color 0.2s ease;
+}
+
+.remember-me-label:hover {
+    color: #ffffff;
+}
+
+.remember-me-label input {
+    width: 15px;
+    height: 15px;
+    margin: 0;
+    accent-color: #e50914;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.remember-me-label span {
+    cursor: pointer;
+}
+
+/* Forgot Password */
+
+.auth-options a,
+.auth-footer a {
+    color: #ff303a;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.auth-options a:hover,
+.auth-footer a:hover {
+    color: #ff6870;
+    text-decoration: underline;
+}
+
+/* ================================
+   LOGIN BUTTON
+================================ */
+
+.auth-submit-btn {
+    width: 100%;
+    min-height: 47px;
+    padding: 12px 18px;
+    background: linear-gradient(135deg, #ff1724, #d9000b);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 16px rgba(229, 9, 20, 0.2);
+}
+
+.auth-submit-btn:hover:not(:disabled) {
+    background: linear-gradient(135deg, #ff303a, #e50914);
+    transform: translateY(-2px);
+    box-shadow: 0 7px 20px rgba(229, 9, 20, 0.3);
+}
+
+.auth-submit-btn:active:not(:disabled) {
+    transform: scale(0.98);
+}
+
+.auth-submit-btn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+/* ================================
+   ERROR MESSAGE
+================================ */
+
+.auth-error {
+    color: #ff5555;
+    font-size: 12px;
+    margin-bottom: 13px;
+    line-height: 1.5;
+    background: rgba(255, 50, 50, 0.08);
+    border: 1px solid rgba(255, 50, 50, 0.2);
+    border-radius: 7px;
+    padding: 9px 11px;
+}
+
+/* ================================
+   LOGIN FOOTER
+================================ */
+
+.auth-footer {
+    text-align: center;
+    margin-top: 20px;
+    color: var(--text-secondary, #a1a1aa);
+    font-size: 13px;
+}
+
+.auth-footer p {
+    line-height: 1.5;
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 600px) {
+
+    .auth-page {
+        padding: 75px 15px 20px;
+    }
+
+    .login-home-btn {
+        top: 17px;
+        left: 17px;
+        width: 38px;
+        height: 38px;
+    }
+
+    .auth-card {
+        max-width: 100%;
+        padding: 25px 21px;
+        border-radius: 12px;
+    }
+
+    .auth-heading h1 {
+        font-size: 24px;
+    }
+
+    .auth-heading p {
+        font-size: 12px;
+    }
+
+    .auth-options {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 360px) {
+
+    .auth-card {
+        padding: 22px 16px;
+    }
+
+    .auth-options {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+}

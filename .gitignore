@@ -1,0 +1,20 @@
+
+# Frontend
+CineScope-Frontend/node_modules/
+CineScope-Frontend/dist/
+CineScope-Frontend/build/
+CineScope-Frontend/.env
+CineScope-Frontend/.env.local
+
+# Backend
+CineScope-Backend/application/logs/*
+!CineScope-Backend/application/logs/index.html
+
+CineScope-Backend/application/cache/*
+!CineScope-Backend/application/cache/index.html
+
+CineScope-Backend/application/config/database.php
+
+# General
+.DS_Store
+Thumbs.db

@@ -1,0 +1,180 @@
+.search-page {
+    min-height: 80vh;
+    padding: 50px 0;
+}
+
+.search-header {
+    margin-bottom: 35px;
+}
+
+.search-header h1 {
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.search-header p {
+    color: var(--text-secondary);
+    font-size: 16px;
+}
+
+.search-controls {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.search-input-wrapper {
+    flex: 1;
+}
+
+.search-input-wrapper input {
+    width: 100%;
+    padding: 15px 18px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+.search-input-wrapper input:focus {
+    border-color: var(--primary-color);
+}
+
+.search-controls select {
+    min-width: 180px;
+    padding: 15px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    color: white;
+    font-size: 15px;
+    outline: none;
+    cursor: pointer;
+}
+
+.search-controls select option {
+    background: var(--bg-card);
+    color: white;
+}
+
+.search-results-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.search-results-header h2 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.search-results-header span {
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.no-movies {
+    text-align: center;
+    padding: 70px 20px;
+    background: var(--bg-secondary);
+    border-radius: 10px;
+}
+
+.no-movies h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.no-movies p {
+    color: var(--text-secondary);
+}
+
+@media (max-width: 600px) {
+
+    .search-header h1 {
+        font-size: 28px;
+    }
+
+    .search-controls {
+        flex-direction: column;
+    }
+
+    .search-controls select {
+        width: 100%;
+    }
+
+    .search-results-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+.search-page .movie-loading {
+    text-align: center;
+    padding: 35px 10px;
+    color: var(--text-secondary);
+}
+
+.search-page .no-movies button {
+    margin-top: 15px;
+    padding: 10px 22px;
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.search-page .no-movies button:hover {
+    background: #c90812;
+}
+
+.search-loading {
+    text-align: center;
+    padding: 50px 20px;
+    color: var(--text-secondary);
+    font-size: 17px;
+}
+
+.search-pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 35px 0;
+}
+
+.search-pagination button,
+.no-movies button {
+    padding: 10px 20px;
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.search-pagination button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.search-pagination span {
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.no-movies button {
+    margin-top: 15px;
+}
+
+.no-movies button:hover,
+.search-pagination button:not(:disabled):hover {
+    background: #c90812;
+}

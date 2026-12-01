@@ -1,0 +1,432 @@
+
+/* ================================
+   WATCHLIST PAGE
+================================ */
+
+.watchlist-page {
+    width: 100%;
+    min-height: 80vh;
+    padding: 45px 0 60px;
+    overflow-x: clip;
+}
+
+.watchlist-page,
+.watchlist-page * {
+    box-sizing: border-box;
+}
+
+/* ================================
+   LOADING
+================================ */
+
+.watchlist-loading {
+    min-height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    color: var(--text-secondary);
+}
+
+.watchlist-loading > svg {
+    font-size: 30px;
+}
+
+.loading-spinner {
+    animation: watchlist-spin 1s linear infinite;
+}
+
+@keyframes watchlist-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ================================
+   HEADER
+================================ */
+
+.watchlist-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.watchlist-header h1 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 30px;
+    margin-bottom: 8px;
+    color: var(--text-primary);
+}
+
+.watchlist-header h1 svg {
+    color: var(--primary-color);
+}
+
+.watchlist-header p {
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+.watchlist-count {
+    flex-shrink: 0;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    padding: 10px 16px;
+    border-radius: 20px;
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+/* ================================
+   ERROR
+================================ */
+
+.watchlist-error {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 14px 16px;
+    margin-bottom: 25px;
+    background: rgba(229, 9, 20, 0.12);
+    border: 1px solid var(--primary-color);
+    border-radius: 8px;
+    color: #ff777e;
+}
+
+.watchlist-error p {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.watchlist-error button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 9px 13px;
+    background: var(--primary-color);
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.watchlist-error button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* ================================
+   WATCHLIST GRID
+================================ */
+
+.watchlist-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* ================================
+   WATCHLIST CARD
+================================ */
+
+.watchlist-card {
+    display: flex;
+    align-items: stretch;
+    gap: 16px;
+    min-width: 0;
+    padding: 15px;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.watchlist-card:hover {
+    border-color: var(--primary-color);
+    transform: translateY(-3px);
+}
+
+/* ================================
+   POSTER
+================================ */
+
+.watchlist-poster-link {
+    flex-shrink: 0;
+    display: block;
+    position: relative;
+    width: 110px;
+    height: 160px;
+    background: var(--bg-card);
+    border-radius: 7px;
+    overflow: hidden;
+}
+
+.watchlist-poster-link img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.watchlist-poster-placeholder {
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+.watchlist-poster-placeholder svg {
+    font-size: 25px;
+    color: var(--primary-color);
+}
+
+/* ================================
+   MOVIE INFORMATION
+================================ */
+
+.watchlist-info {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.watchlist-info h3 {
+    width: 100%;
+    font-size: 17px;
+    line-height: 1.4;
+    margin: 5px 0 8px;
+    color: var(--text-primary);
+    overflow-wrap: anywhere;
+}
+
+.watchlist-info p {
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+.watchlist-movie-meta {
+    margin: 0;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.watchlist-rating {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--secondary-color);
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.watchlist-rating svg {
+    color: var(--secondary-color);
+}
+
+/* ================================
+   ACTIONS
+================================ */
+
+.watchlist-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: auto;
+    padding-top: 12px;
+}
+
+.watchlist-actions a {
+    color: white;
+    background: var(--primary-color);
+    padding: 8px 12px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 12px;
+    white-space: nowrap;
+    transition: opacity 0.3s ease;
+}
+
+.watchlist-actions a:hover {
+    opacity: 0.85;
+}
+
+.watchlist-actions button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    color: #ff5555;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 8px;
+    transition: color 0.3s ease;
+}
+
+.watchlist-actions button:hover {
+    color: #ff2222;
+}
+
+.watchlist-actions button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* ================================
+   EMPTY WATCHLIST
+================================ */
+
+.empty-watchlist {
+    text-align: center;
+    padding: 80px 20px;
+    background: var(--bg-secondary);
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+}
+
+.empty-watchlist > svg {
+    font-size: 45px;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.empty-watchlist h2 {
+    margin-bottom: 10px;
+    color: var(--text-primary);
+}
+
+.empty-watchlist p {
+    color: var(--text-secondary);
+    margin-bottom: 25px;
+}
+
+.empty-watchlist a {
+    display: inline-block;
+    background: var(--primary-color);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+}
+
+.empty-watchlist a:hover {
+    opacity: 0.85;
+}
+
+/* ================================
+   TABLET
+================================ */
+
+@media (max-width: 1100px) {
+    .watchlist-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .watchlist-page {
+        padding: 35px 0 45px;
+    }
+
+    .watchlist-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .watchlist-card {
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .watchlist-poster-link {
+        width: 95px;
+        height: 145px;
+    }
+
+    .watchlist-info h3 {
+        font-size: 15px;
+    }
+
+    .watchlist-actions {
+        gap: 7px;
+    }
+}
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 600px) {
+    .watchlist-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .watchlist-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .watchlist-header h1 {
+        font-size: 26px;
+    }
+
+    .watchlist-card {
+        padding: 14px;
+    }
+
+    .watchlist-poster-link {
+        width: 110px;
+        height: 160px;
+    }
+
+    .watchlist-info h3 {
+        font-size: 16px;
+    }
+}
+
+/* ================================
+   SMALL MOBILE
+================================ */
+
+@media (max-width: 400px) {
+    .watchlist-card {
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .watchlist-poster-link {
+        width: 90px;
+        height: 135px;
+    }
+
+    .watchlist-info h3 {
+        font-size: 15px;
+    }
+
+    .watchlist-actions {
+        gap: 7px;
+    }
+
+    .watchlist-actions a {
+        padding: 7px 9px;
+        font-size: 11px;
+    }
+}
