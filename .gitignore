@@ -18,4 +18,3 @@ CineScope-Backend/application/cache/*
 .DS_Store
 Thumbs.db
 
-/CineScope-Backend/application/config/certs/isrgrootx1.pem
