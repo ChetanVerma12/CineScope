@@ -20,7 +20,7 @@ $db['default'] = array(
     'char_set'     => 'utf8mb4',
     'dbcollat'     => 'utf8mb4_unicode_ci',
     'encrypt'      => array(
-        'ssl_ca' => '/etc/secrets/isrgrootx1.pem'
+        'ssl_ca' => APPPATH . 'config/certs/isrgrootx1.pem'
     ),
     'compress'     => FALSE,
     'stricton'     => FALSE,
