@@ -188,3 +188,5 @@ $route['api/v1/admin/reviews/(:num)/reject']['PUT'] =
 // Delete Review
 $route['api/v1/admin/reviews/(:num)']['DELETE'] =
     'api/v1/admin/delete_review/$1';
+
+$route['api/v1/dbtest']['GET'] = 'api/v1/dbtest/index';
