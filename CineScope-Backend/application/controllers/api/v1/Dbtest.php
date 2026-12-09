@@ -35,11 +35,14 @@ class Dbtest extends CI_Controller
         // Check database connection
         $db = $this->load->database('default', TRUE);
 
-        $checks['DB_CONNECTED'] = ($db->conn_id !== FALSE);
+        $checks['DB_CONNECTED'] = (
+            isset($db->conn_id) && $db->conn_id instanceof mysqli
+        );
 
         if (!$checks['DB_CONNECTED']) {
-            // Capture actual database connection error
-            $checks['DB_ERROR'] = $db->error();
+            // Capture actual MySQLi connection error
+            $checks['DB_ERROR_CODE'] = mysqli_connect_errno();
+            $checks['DB_ERROR_MESSAGE'] = mysqli_connect_error();
         }
 
         if ($checks['DB_CONNECTED']) {
