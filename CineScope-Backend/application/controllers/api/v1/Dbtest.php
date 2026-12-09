@@ -26,10 +26,12 @@ class Dbtest extends CI_Controller
             $checks[$key] = getenv($key) !== false && getenv($key) !== '';
         }
 
-        $ca = '/etc/secrets/isrgrootx1.pem';
+        // Check local CA certificate
+        $ca = APPPATH . 'config/certs/isrgrootx1.pem';
         $checks['SSL_CA_EXISTS'] = file_exists($ca);
         $checks['SSL_CA_READABLE'] = is_readable($ca);
 
+        // Check database connection
         $db = $this->load->database('default', TRUE);
 
         $checks['DB_CONNECTED'] = ($db->conn_id !== FALSE);
