@@ -22,6 +22,7 @@ class Dbtest extends CI_Controller
 
         $checks = [];
 
+        // Check database environment variables
         foreach (['DB_HOST', 'DB_PORT', 'DB_USER', 'DB_PASS', 'DB_NAME'] as $key) {
             $checks[$key] = getenv($key) !== false && getenv($key) !== '';
         }
@@ -35,6 +36,11 @@ class Dbtest extends CI_Controller
         $db = $this->load->database('default', TRUE);
 
         $checks['DB_CONNECTED'] = ($db->conn_id !== FALSE);
+
+        if (!$checks['DB_CONNECTED']) {
+            // Capture actual database connection error
+            $checks['DB_ERROR'] = $db->error();
+        }
 
         if ($checks['DB_CONNECTED']) {
             $checks['DATABASE_NAME'] = $db->database;
